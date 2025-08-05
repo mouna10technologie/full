@@ -1,0 +1,77 @@
+<!Doctype html>
+<html>
+<head><title> form</title>
+</head>
+<body>
+<h2>formulaire d'inscription à l'université des full stack      </h2>
+<form>
+<fieldset>
+<legend>  information personnel  </legend>
+ <label for="nom"> Nom:</label>
+<input type="text" id="nom"  name= "nom" placeholder="nom" required><br><br>
+
+<label for="prénom"> Prénom:</label>
+<input type="text" id="prénom" name="prénom" required placeholder="prénom"><br><br>
+
+<label for="adresse"> Adresse:</label>
+<input type="text" id="adresse" name="adresse" required><br><br>
+
+<label for="cin">CIN:</label>
+<input type="text" id="cin" name ="cin" required><br><br>
+<p> Genre :</p>
+<label for="genre">femme</label>
+<input type="radio" id ="genre" value="femme" name="gender">
+<label for="genre">homme</label>
+<input type="radio" id ="genre" value ="homme" name="gender"><br><br>
+
+ <p> Situation familère</p>
+ <label for="situation">Marié</label>
+ <input type="checkbox" id="situation">
+ <label for="situation">Célibataire</label>
+ <input type="checkbox" id="situation">
+</fieldset><br>
+
+ <fieldset> 
+    <legend> formation et diplomes</legend>
+    <label for="niveau">Niveau d'étude:</label>
+    <select id="niveau">
+          <option value="bac">bac</option>
+          <option value="bac+2">bac+2</option>
+          <option value="bac+3">bac+3</option>
+          <option value="bac+5">bac+5</option>
+
+    </select><br><br>
+    <legend>documents à fournir:</legend>
+    <label for="pièces joint">Bac:</label>
+   <input type="file" id="pièces joint" name="documents" ><br><br>
+
+   <label for="pièces joint">image:</label>
+   <input type="file" id="pièces joint" name="documents" >
+
+    
+ </fieldset>
+ <input type="submit" value=" submit">
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</form>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head><title>fourmulaire</title></head>
+<body>
+    <h3>  fourmulaire  des joueurs XXXXX</h3>
+    <form>
+ <fieldset>
+    <legend> joueur 1 </legend>
+    <label for="nom">Nom:</label>
+    <input type="text" id="nom"  value="nom" name="nom" placeholder="nom" required/><br><br>
+
+    <label for="prénom">Prénom:</label>
+    <input type="text" id="prénom"  value="prénom" name="prénom" placeholder="Prénom" required/><br><br>
+
+    <label for="*color"> Couleur de joueur:</label>
+    <input type="color" id="color" value="couleur" name="couleur" /><br><br>
+
+ </fieldset>
+ <fieldset>
+        <legend>  Genre:</legend>
+        <label for="male">Homme</label>
+        <input type="radio"  id="male" value="homme"  name="genre" >
+        <label>Femme</label>
+        <input type="radio" id="female" value="femme" name="genre">
+
+ </fieldset>
+ <fieldset>
+    <legend> type de jeux à choisir:</legend>
+    <label for="Jeux">Games of thrones</label>
+    <input type="checkbox" id="Jeux" value="Games of thrones" name="jeux"><br>
+    <label for="Jeux">super mario</label>
+    <input type="checkbox" id="Jeux" value="super mario" name="jeux"><br>
+    <label for="Jeux">Prince of Persia</label>
+    <input type="checkbox" id="Jeux" value="Prince of Persia" name="jeux"><br>
+    <label for="Jeux">Trail Out. Sortie</label>
+    <input type="checkbox" id="Jeux" value="Trail Out. Sortie" name="jeux"><br>
+
+<label for="joueur">télecharger votre porte folio joueur:</label>
+<input type="file" id="joueur" value="joueur 1" name="joueurs"/>
+
+
+ </fieldset>
+ 
+<br>
+<label for="degré">grade de joueur</label>
+<select id="degré"  required>
+    <option value=""  >choose one </option>
+    <option value="grade a">grade a</option>
+    <option value="grade b">grade b</option>
+    <option value="grade c">grade c</option>
+
+
+</select>
+
+
+
+
+<input type="submit" value="soumettre"><br><br>
+<input  type="reset" value="rénitialisé">
+
+    </form>
+  
+
+</body>
+
+
+</html>
